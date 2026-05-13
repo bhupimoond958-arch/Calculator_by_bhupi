@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcu by Bhupi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== SPLASH SCREEN ===== -->
+    <div id="splash">
+        <img src="Cute_Girl.jpeg" alt="Cute Girl" id="splash-img">
+        <div class="speech-bubble">
+            Hello! 👋
+            <div class="bubble-dot dot1"></div>
+            <div class="bubble-dot dot2"></div>
+            <div class="bubble-dot dot3"></div>
+        </div>
+    </div>
+
+    <!-- ===== MAIN APP ===== -->
+    <div id="app" class="hidden">
+
+        <!-- Notch Guy Banner -->
+        <div class="notch-banner">
+            <img src="The_notchguy.jpeg" alt="The Notch Guy" id="notch-img">
+            <div class="notch-overlay">
+                <span class="notch-tag">💡 Fun Fact</span>
+                <p class="notch-text">"Do you know that notch in iPhones was a tribute to Rajpal"</p>
+            </div>
+        </div>
+
+        <!-- Calculator -->
+        <div class="calc-wrapper">
+            <div class="calculator">
+                <div class="display">
+                    <input type="text" id="display" readonly placeholder="0">
+                </div>
+                <div class="buttons">
+                    <button class="btn function-btn" onclick="clearDisplay()">C</button>
+                    <button class="btn function-btn" onclick="deleteLast()">DEL</button>
+                    <button class="btn function-btn" onclick="appendOperator('/')">/</button>
+                    <button class="btn function-btn" onclick="appendOperator('*')">*</button>
+
+                    <button class="btn" onclick="appendNumber('7')">7</button>
+                    <button class="btn" onclick="appendNumber('8')">8</button>
+                    <button class="btn" onclick="appendNumber('9')">9</button>
+                    <button class="btn function-btn" onclick="appendOperator('-')">-</button>
+
+                    <button class="btn" onclick="appendNumber('4')">4</button>
+                    <button class="btn" onclick="appendNumber('5')">5</button>
+                    <button class="btn" onclick="appendNumber('6')">6</button>
+                    <button class="btn function-btn" onclick="appendOperator('+')">+</button>
+
+                    <button class="btn" onclick="appendNumber('1')">1</button>
+                    <button class="btn" onclick="appendNumber('2')">2</button>
+                    <button class="btn" onclick="appendNumber('3')">3</button>
+                    <button class="btn function-btn" onclick="appendOperator('.')">.</button>
+
+                    <button class="btn" onclick="appendNumber('0')">0</button>
+                    <button class="btn equals-btn" onclick="calculate()">=</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
